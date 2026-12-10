@@ -1,3 +1,12 @@
+# v0.1.1
+
+- Identify the frozen SigLIP2, MiniLM, CLIP, PANNs Cnn14 and YOLO11n extractors.
+- Separate extraction model and calculation in the 234-row feature dictionary.
+- Specify deterministic text rules, FIT-only PCA, fixed Gaussian projections,
+  summer Landsat composites and video-window summaries.
+- Preserve the model-function bodies, numerical utilities and initial release.
+- Include metadata only; no source observations, media or weights were added.
+
 # v0.1.0
 
 - Publish original development and application architecture functions.

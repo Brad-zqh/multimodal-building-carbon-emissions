@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mf-gtnnwr"
-version = "0.1.0"
+version = "0.1.1"
 description = "Multimodal building-carbon model definitions and reusable scientific plotting utilities"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "matplotlib>=3.8"]
