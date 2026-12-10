@@ -56,7 +56,7 @@ traffic flow or energy consumption. See the dictionary and model contract.
 
 ## Version and citation
 
-Version 0.1.1 documents the actual frozen extraction models and coordinate
+Version 0.1.2 documents the actual frozen extraction models and coordinate
 calculations. The architecture functions are unchanged from version 0.1.0. No archival DOI has been assigned in
 this repository. Cite the tagged release and its commit; do not invent a DOI.
 The release does not claim acceptance by a journal or that one model dominates

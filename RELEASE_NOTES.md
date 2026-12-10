@@ -1,3 +1,10 @@
+# v0.1.2
+
+- Clarify that vehicle-count dispersion is computed within each 50-frame window.
+- Clarify that absolute vehicle-count changes compare adjacent frames, then are averaged across windows/videos.
+- Preserve every extraction calculation, feature key, model-function body and numerical result.
+- This patch changes metadata descriptions only; no observations, media or weights are added.
+
 # v0.1.1
 
 - Identify the frozen SigLIP2, MiniLM, CLIP, PANNs Cnn14 and YOLO11n extractors.
