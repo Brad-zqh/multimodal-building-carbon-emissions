@@ -1,3 +1,15 @@
+# Unreleased — no-video development audit
+
+- Added `no_video_development.py`, a data-independent public core matching the
+  December 2026 three-channel development architecture.
+- Added a path-independent protocol, aggregate result tables and explicit
+  interpretation boundaries under `experiments/no_video_20261216/`.
+- Added a 191-row no-video feature dictionary. Historical video definitions
+  remain in the 234-row 0.1.2 dictionary for backward compatibility and are not
+  part of the candidate main branch.
+- Added synthetic forward checks. No original media, addresses, observations,
+  labels, fitted weights or credentials were uploaded.
+
 # v0.1.2
 
 - Clarify that vehicle-count dispersion is computed within each 50-frame window.

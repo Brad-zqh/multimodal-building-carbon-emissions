@@ -1,0 +1,897 @@
+panel,pair,omit,remaining,delta
+B,Joint:prior,Adult Education,3040,-20.662192338504738
+B,Joint:prior,Ambulatory Surgical Center,3042,-20.631532647605997
+B,Joint:prior,Automobile Dealership,3038,-20.671013659896396
+B,Joint:prior,Bank Branch,3040,-20.670522596452265
+B,Joint:prior,College/University,2946,-21.230134931816643
+B,Joint:prior,Commerce de détail,3042,-20.65678233026808
+B,Joint:prior,Convention Center,3042,-20.684842537998072
+B,Joint:prior,Courthouse,3040,-20.75841639612913
+B,Joint:prior,Data Center,3040,-0.09121151750199555
+B,Joint:prior,Distribution Center,3042,-20.66749927797703
+B,Joint:prior,Enclosed Mall,3034,-20.689834050057588
+B,Joint:prior,Financial Office,3037,-20.71510137544979
+B,Joint:prior,Fitness Center/Health Club/Gym,3032,-20.729186291521234
+B,Joint:prior,Hotel,2950,-21.294920035909556
+B,Joint:prior,Ice/Curling Rink,3042,-20.657933631888028
+B,Joint:prior,Indoor Arena,3042,-20.59986278392273
+B,Joint:prior,K-12 School,2543,-24.83413879829259
+B,Joint:prior,Laboratory,3017,-20.608150156974716
+B,Joint:prior,Library,3035,-20.688713630026903
+B,Joint:prior,Lifestyle Center,3042,-20.65551152473952
+B,Joint:prior,Medical Office,3027,-20.80226368821717
+B,Joint:prior,Mixed Use Property,3004,-21.069147563803263
+B,Joint:prior,Movie Theater,3039,-20.6836490986919
+B,Joint:prior,Multifamily Housing,1504,-42.33423084920083
+B,Joint:prior,Museum,3037,-20.300018428264885
+B,Joint:prior,Office,2668,-23.958536504469322
+B,Joint:prior,Other,3014,-20.78463606667742
+B,Joint:prior,Other - Education,3041,-20.656964830106002
+B,Joint:prior,Other - Entertainment/Public Assembly,3038,-20.68617047664448
+B,Joint:prior,Other - Lodging/Residential,3039,-20.6718037351994
+B,Joint:prior,Other - Mall,3036,-20.666407217709526
+B,Joint:prior,Other - Public Services,3041,-20.668423392295267
+B,Joint:prior,Other - Recreation,3027,-20.716419616093347
+B,Joint:prior,Other - Services,3042,-20.652310054657708
+B,Joint:prior,Outpatient Rehabilitation/Physical Therapy,3041,-20.67022747096308
+B,Joint:prior,Performing Arts,3035,-20.704830923324355
+B,Joint:prior,Pre-school/Daycare,3041,-20.66316692282938
+B,Joint:prior,Prison/Incarceration,3041,-20.644045313686302
+B,Joint:prior,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-20.65623617499552
+B,Joint:prior,Residence Hall/Dormitory,3019,-20.765333134875394
+B,Joint:prior,Residential Care Facility,3030,-20.789821750849203
+B,Joint:prior,Retail Store,2988,-20.946548195608816
+B,Joint:prior,Senior Care Community,2976,-20.928560305082357
+B,Joint:prior,Senior Living Community,2981,-20.879266333866465
+B,Joint:prior,Social/Meeting Hall,3039,-20.679120981204225
+B,Joint:prior,Strip Mall,3011,-20.822721634455995
+B,Joint:prior,Supermarket/Grocery Store,2992,-20.9759998325952
+B,Joint:prior,Urgent Care/Clinic/Other Outpatient,3042,-20.82518737222989
+B,Joint:prior,Vehicle Dealership,3041,-20.66623864623088
+B,Joint:prior,Wholesale Club/Supercenter,3034,-20.69849232829618
+B,Joint:prior,Worship Facility,3031,-20.727681630421536
+B,Joint:FG,Adult Education,3040,-25.640144560135926
+B,Joint:FG,Ambulatory Surgical Center,3042,-25.610122118485737
+B,Joint:FG,Automobile Dealership,3038,-25.63010657364691
+B,Joint:FG,Bank Branch,3040,-25.68413651363595
+B,Joint:FG,College/University,2946,-26.108023938957835
+B,Joint:FG,Commerce de détail,3042,-25.67492169142075
+B,Joint:FG,Convention Center,3042,-25.491253028527286
+B,Joint:FG,Courthouse,3040,-25.914546850947897
+B,Joint:FG,Data Center,3040,-5.04431707410297
+B,Joint:FG,Distribution Center,3042,-25.67756423499352
+B,Joint:FG,Enclosed Mall,3034,-25.690529982043063
+B,Joint:FG,Financial Office,3037,-25.846463942025014
+B,Joint:FG,Fitness Center/Health Club/Gym,3032,-25.694716022241703
+B,Joint:FG,Hotel,2950,-26.31369285678164
+B,Joint:FG,Ice/Curling Rink,3042,-25.66454552076501
+B,Joint:FG,Indoor Arena,3042,-25.511128332540288
+B,Joint:FG,K-12 School,2543,-30.6922284603834
+B,Joint:FG,Laboratory,3017,-24.93071721994914
+B,Joint:FG,Library,3035,-25.60731963229436
+B,Joint:FG,Lifestyle Center,3042,-25.658034721906507
+B,Joint:FG,Medical Office,3027,-25.845754398832497
+B,Joint:FG,Mixed Use Property,3004,-25.435626641236137
+B,Joint:FG,Movie Theater,3039,-25.707979221607474
+B,Joint:FG,Multifamily Housing,1504,-52.082751880154845
+B,Joint:FG,Museum,3037,-25.43074151268167
+B,Joint:FG,Office,2668,-28.388782132086863
+B,Joint:FG,Other,3014,-25.60186370047993
+B,Joint:FG,Other - Education,3041,-25.642062357984816
+B,Joint:FG,Other - Entertainment/Public Assembly,3038,-25.688788930886705
+B,Joint:FG,Other - Lodging/Residential,3039,-25.647948578698646
+B,Joint:FG,Other - Mall,3036,-25.625774817179995
+B,Joint:FG,Other - Public Services,3041,-25.68424943602524
+B,Joint:FG,Other - Recreation,3027,-25.65250149944694
+B,Joint:FG,Other - Services,3042,-25.64811410512378
+B,Joint:FG,Outpatient Rehabilitation/Physical Therapy,3041,-25.692594622688162
+B,Joint:FG,Performing Arts,3035,-25.68007442260383
+B,Joint:FG,Pre-school/Daycare,3041,-25.680148144946514
+B,Joint:FG,Prison/Incarceration,3041,-25.613678697031478
+B,Joint:FG,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-25.659547271330794
+B,Joint:FG,Residence Hall/Dormitory,3019,-25.672372476735223
+B,Joint:FG,Residential Care Facility,3030,-25.88897743580943
+B,Joint:FG,Retail Store,2988,-25.885895117450232
+B,Joint:FG,Senior Care Community,2976,-25.492481687736124
+B,Joint:FG,Senior Living Community,2981,-25.44122414253613
+B,Joint:FG,Social/Meeting Hall,3039,-25.67774649933289
+B,Joint:FG,Strip Mall,3011,-25.69475137915634
+B,Joint:FG,Supermarket/Grocery Store,2992,-25.807369528696395
+B,Joint:FG,Urgent Care/Clinic/Other Outpatient,3042,-25.819707909290265
+B,Joint:FG,Vehicle Dealership,3041,-25.640261996193992
+B,Joint:FG,Wholesale Club/Supercenter,3034,-25.66983338214074
+B,Joint:FG,Worship Facility,3031,-25.737249253794193
+B,Joint:Fixed,Adult Education,3040,0.16731622314278702
+B,Joint:Fixed,Ambulatory Surgical Center,3042,0.18428129960257836
+B,Joint:Fixed,Automobile Dealership,3038,0.1722075472821648
+B,Joint:Fixed,Bank Branch,3040,0.15898596519525937
+B,Joint:Fixed,College/University,2946,0.26399474483254093
+B,Joint:Fixed,Commerce de détail,3042,0.1590316169404936
+B,Joint:Fixed,Convention Center,3042,0.13097140921049777
+B,Joint:Fixed,Courthouse,3040,0.07109216551839569
+B,Joint:Fixed,Data Center,3040,0.16042220467957552
+B,Joint:Fixed,Distribution Center,3042,0.15833444057633678
+B,Joint:Fixed,Enclosed Mall,3034,0.18086668409154957
+B,Joint:Fixed,Financial Office,3037,0.156795966397049
+B,Joint:Fixed,Fitness Center/Health Club/Gym,3032,0.1552813956187647
+B,Joint:Fixed,Hotel,2950,0.17006505812721628
+B,Joint:Fixed,Ice/Curling Rink,3042,0.15788031532054553
+B,Joint:Fixed,Indoor Arena,3042,0.21595116328583935
+B,Joint:Fixed,K-12 School,2543,0.06625680823847646
+B,Joint:Fixed,Laboratory,3017,0.3801514762398954
+B,Joint:Fixed,Library,3035,0.1751104317221841
+B,Joint:Fixed,Lifestyle Center,3042,0.16030242246905482
+B,Joint:Fixed,Medical Office,3027,0.11670097230760293
+B,Joint:Fixed,Mixed Use Property,3004,0.009982272218205693
+B,Joint:Fixed,Movie Theater,3039,0.1527135296096695
+B,Joint:Fixed,Multifamily Housing,1504,-0.23203269267921967
+B,Joint:Fixed,Museum,3037,0.08741690766500002
+B,Joint:Fixed,Office,2668,-0.20803662191378014
+B,Joint:Fixed,Other,3014,0.22455637771822398
+B,Joint:Fixed,Other - Education,3041,0.16569417265903405
+B,Joint:Fixed,Other - Entertainment/Public Assembly,3038,0.15705073053408444
+B,Joint:Fixed,Other - Lodging/Residential,3039,0.16455889310217095
+B,Joint:Fixed,Other - Mall,3036,0.1914547284113119
+B,Joint:Fixed,Other - Public Services,3041,0.15423561046976983
+B,Joint:Fixed,Other - Recreation,3027,0.2025450444314221
+B,Joint:Fixed,Other - Services,3042,0.16350389255086514
+B,Joint:Fixed,Outpatient Rehabilitation/Physical Therapy,3041,0.1524315318019584
+B,Joint:Fixed,Performing Arts,3035,0.15899313842473184
+B,Joint:Fixed,Pre-school/Daycare,3041,0.1594920799356598
+B,Joint:Fixed,Prison/Incarceration,3041,0.17861368907873176
+B,Joint:Fixed,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,0.15957777221305228
+B,Joint:Fixed,Residence Hall/Dormitory,3019,0.2090643568134007
+B,Joint:Fixed,Residential Care Facility,3030,0.10843106347703023
+B,Joint:Fixed,Retail Store,2988,0.24545516028425612
+B,Joint:Fixed,Senior Care Community,2976,0.34889467724576495
+B,Joint:Fixed,Senior Living Community,2981,0.3625001966295091
+B,Joint:Fixed,Social/Meeting Hall,3039,0.15724164709734578
+B,Joint:Fixed,Strip Mall,3011,0.20740325010344912
+B,Joint:Fixed,Supermarket/Grocery Store,2992,0.1876719680092397
+B,Joint:Fixed,Urgent Care/Clinic/Other Outpatient,3042,0.1683416346538412
+B,Joint:Fixed,Vehicle Dealership,3041,0.15642035653415706
+B,Joint:Fixed,Wholesale Club/Supercenter,3034,0.17220840585295724
+B,Joint:Fixed,Worship Facility,3031,0.16367634628861794
+B,Joint:Strong,Adult Education,3040,0.9648691087095469
+B,Joint:Strong,Ambulatory Surgical Center,3042,0.982395526715083
+B,Joint:Strong,Automobile Dealership,3038,0.9721823755103286
+B,Joint:Strong,Bank Branch,3040,0.9724885184646463
+B,Joint:Strong,College/University,2946,1.0024178526986434
+B,Joint:Strong,Commerce de détail,3042,0.9713570624240296
+B,Joint:Strong,Convention Center,3042,0.8492962030831084
+B,Joint:Strong,Courthouse,3040,0.9655438755850774
+B,Joint:Strong,Data Center,3040,0.7485950526613767
+B,Joint:Strong,Distribution Center,3042,0.9713098950543138
+B,Joint:Strong,Enclosed Mall,3034,0.9923763201099882
+B,Joint:Strong,Financial Office,3037,0.953515021152689
+B,Joint:Strong,Fitness Center/Health Club/Gym,3032,0.9723546654936078
+B,Joint:Strong,Hotel,2950,0.9584028723851375
+B,Joint:Strong,Ice/Curling Rink,3042,0.970955318800645
+B,Joint:Strong,Indoor Arena,3042,0.9794392750504738
+B,Joint:Strong,K-12 School,2543,1.0891021324397958
+B,Joint:Strong,Laboratory,3017,1.0297847943188652
+B,Joint:Strong,Library,3035,0.9800907224428941
+B,Joint:Strong,Lifestyle Center,3042,0.9722803952240234
+B,Joint:Strong,Medical Office,3027,0.9455266086899835
+B,Joint:Strong,Mixed Use Property,3004,0.6667908631257564
+B,Joint:Strong,Movie Theater,3039,0.9725065644186843
+B,Joint:Strong,Multifamily Housing,1504,2.04128675126372
+B,Joint:Strong,Museum,3037,0.9743565086683814
+B,Joint:Strong,Office,2668,0.785276043716572
+B,Joint:Strong,Other,3014,0.968217466058329
+B,Joint:Strong,Other - Education,3041,0.9689884055627485
+B,Joint:Strong,Other - Entertainment/Public Assembly,3038,0.9694003044284409
+B,Joint:Strong,Other - Lodging/Residential,3039,0.9653564450952414
+B,Joint:Strong,Other - Mall,3036,0.9727385984578314
+B,Joint:Strong,Other - Public Services,3041,0.9711523583004986
+B,Joint:Strong,Other - Recreation,3027,0.9857115020472795
+B,Joint:Strong,Other - Services,3042,0.9723111744087682
+B,Joint:Strong,Outpatient Rehabilitation/Physical Therapy,3041,0.9718551680471395
+B,Joint:Strong,Performing Arts,3035,0.9762172104521133
+B,Joint:Strong,Pre-school/Daycare,3041,0.9754261162693515
+B,Joint:Strong,Prison/Incarceration,3041,0.9643309749782227
+B,Joint:Strong,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,0.9707457150374387
+B,Joint:Strong,Residence Hall/Dormitory,3019,0.9789678982855073
+B,Joint:Strong,Residential Care Facility,3030,0.9661730782432164
+B,Joint:Strong,Retail Store,2988,1.0345596186974384
+B,Joint:Strong,Senior Care Community,2976,0.9960317629074458
+B,Joint:Strong,Senior Living Community,2981,1.0112086228117323
+B,Joint:Strong,Social/Meeting Hall,3039,0.9739579921744803
+B,Joint:Strong,Strip Mall,3011,0.980494730271256
+B,Joint:Strong,Supermarket/Grocery Store,2992,0.9686954178722631
+B,Joint:Strong,Urgent Care/Clinic/Other Outpatient,3042,0.9723859763734766
+B,Joint:Strong,Vehicle Dealership,3041,0.9707720129338473
+B,Joint:Strong,Wholesale Club/Supercenter,3034,0.9788154995352912
+B,Joint:Strong,Worship Facility,3031,0.9731734779476088
+B,Joint:Numeric,Adult Education,3040,-5.197955798034376
+B,Joint:Numeric,Ambulatory Surgical Center,3042,-5.1786234254244405
+B,Joint:Numeric,Automobile Dealership,3038,-5.165440244901514
+B,Joint:Numeric,Bank Branch,3040,-5.238757442619323
+B,Joint:Numeric,College/University,2946,-4.964057933647703
+B,Joint:Numeric,Commerce de détail,3042,-5.233735050382718
+B,Joint:Numeric,Convention Center,3042,-5.0715769694103585
+B,Joint:Numeric,Courthouse,3040,-5.493738040442342
+B,Joint:Numeric,Data Center,3040,-4.785406626958467
+B,Joint:Numeric,Distribution Center,3042,-5.235788328412287
+B,Joint:Numeric,Enclosed Mall,3034,-5.213035653936759
+B,Joint:Numeric,Financial Office,3037,-5.2125171527409755
+B,Joint:Numeric,Fitness Center/Health Club/Gym,3032,-5.214202499076097
+B,Joint:Numeric,Hotel,2950,-5.203522408136237
+B,Joint:Numeric,Ice/Curling Rink,3042,-5.232605699785642
+B,Joint:Numeric,Indoor Arena,3042,-5.076355494980845
+B,Joint:Numeric,K-12 School,2543,-6.290281791633398
+B,Joint:Numeric,Laboratory,3017,-4.23703192956092
+B,Joint:Numeric,Library,3035,-5.139967011561263
+B,Joint:Numeric,Lifestyle Center,3042,-5.2313511052446175
+B,Joint:Numeric,Medical Office,3027,-5.329536265271668
+B,Joint:Numeric,Mixed Use Property,3004,-4.762182348804066
+B,Joint:Numeric,Movie Theater,3039,-5.260680180419049
+B,Joint:Numeric,Multifamily Housing,1504,-10.859729171270033
+B,Joint:Numeric,Museum,3037,-5.4245251031668635
+B,Joint:Numeric,Office,2668,-5.274820196352839
+B,Joint:Numeric,Other,3014,-5.029356325097966
+B,Joint:Numeric,Other - Education,3041,-5.2096225329781705
+B,Joint:Numeric,Other - Entertainment/Public Assembly,3038,-5.243957972327269
+B,Joint:Numeric,Other - Lodging/Residential,3039,-5.205113906899
+B,Joint:Numeric,Other - Mall,3036,-5.136124183586572
+B,Joint:Numeric,Other - Public Services,3041,-5.249760784147737
+B,Joint:Numeric,Other - Recreation,3027,-5.131114512277936
+B,Joint:Numeric,Other - Services,3042,-5.220336788771464
+B,Joint:Numeric,Outpatient Rehabilitation/Physical Therapy,3041,-5.2547785276627135
+B,Joint:Numeric,Performing Arts,3035,-5.2392043862254045
+B,Joint:Numeric,Pre-school/Daycare,3041,-5.244619136764974
+B,Joint:Numeric,Prison/Incarceration,3041,-5.162553754468278
+B,Joint:Numeric,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-5.230810342616647
+B,Joint:Numeric,Residence Hall/Dormitory,3019,-5.06764918047365
+B,Joint:Numeric,Residential Care Facility,3030,-5.384261716039666
+B,Joint:Numeric,Retail Store,2988,-5.108912386846235
+B,Joint:Numeric,Senior Care Community,2976,-4.607452939970418
+B,Joint:Numeric,Senior Living Community,2981,-4.577526685485834
+B,Joint:Numeric,Social/Meeting Hall,3039,-5.219654951078457
+B,Joint:Numeric,Strip Mall,3011,-5.088689234409307
+B,Joint:Numeric,Supermarket/Grocery Store,2992,-5.061067786530489
+B,Joint:Numeric,Urgent Care/Clinic/Other Outpatient,3042,-5.203633636508528
+B,Joint:Numeric,Vehicle Dealership,3041,-5.207528800797941
+B,Joint:Numeric,Wholesale Club/Supercenter,3034,-5.19691494143017
+B,Joint:Numeric,Worship Facility,3031,-5.235863095660379
+B,Joint:NetSwap,Adult Education,3040,-0.8445385768138574
+B,Joint:NetSwap,Ambulatory Surgical Center,3042,-0.7999162679301834
+B,Joint:NetSwap,Automobile Dealership,3038,-0.8190569507919668
+B,Joint:NetSwap,Bank Branch,3040,-0.8505496784715462
+B,Joint:NetSwap,College/University,2946,-0.772801602638107
+B,Joint:NetSwap,Commerce de détail,3042,-0.8541029335626885
+B,Joint:NetSwap,Convention Center,3042,-0.8705286948099026
+B,Joint:NetSwap,Courthouse,3040,-0.9581367544188096
+B,Joint:NetSwap,Data Center,3040,-0.8923189395598717
+B,Joint:NetSwap,Distribution Center,3042,-0.852381808306209
+B,Joint:NetSwap,Enclosed Mall,3034,-0.8498836000276105
+B,Joint:NetSwap,Financial Office,3037,-0.8635483404506762
+B,Joint:NetSwap,Fitness Center/Health Club/Gym,3032,-0.8272634756315402
+B,Joint:NetSwap,Hotel,2950,-0.7524157566308356
+B,Joint:NetSwap,Ice/Curling Rink,3042,-0.8542689599856681
+B,Joint:NetSwap,Indoor Arena,3042,-0.8329872333723838
+B,Joint:NetSwap,K-12 School,2543,-1.1623272249647076
+B,Joint:NetSwap,Laboratory,3017,-0.35871028495909385
+B,Joint:NetSwap,Library,3035,-0.7892415206628569
+B,Joint:NetSwap,Lifestyle Center,3042,-0.8505212683991431
+B,Joint:NetSwap,Medical Office,3027,-0.9445857582434655
+B,Joint:NetSwap,Mixed Use Property,3004,-0.8756563769741621
+B,Joint:NetSwap,Movie Theater,3039,-0.8550933619633254
+B,Joint:NetSwap,Multifamily Housing,1504,-2.02833919122641
+B,Joint:NetSwap,Museum,3037,-0.9106685150979075
+B,Joint:NetSwap,Office,2668,-1.0147813752587167
+B,Joint:NetSwap,Other,3014,-0.7591335624308415
+B,Joint:NetSwap,Other - Education,3041,-0.8468069505742071
+B,Joint:NetSwap,Other - Entertainment/Public Assembly,3038,-0.8631268819327563
+B,Joint:NetSwap,Other - Lodging/Residential,3039,-0.8530574645988136
+B,Joint:NetSwap,Other - Mall,3036,-0.8025795037269562
+B,Joint:NetSwap,Other - Public Services,3041,-0.8589666256951507
+B,Joint:NetSwap,Other - Recreation,3027,-0.8120992195683219
+B,Joint:NetSwap,Other - Services,3042,-0.8445169465239539
+B,Joint:NetSwap,Outpatient Rehabilitation/Physical Therapy,3041,-0.8601473535544423
+B,Joint:NetSwap,Performing Arts,3035,-0.8469246791746816
+B,Joint:NetSwap,Pre-school/Daycare,3041,-0.846207869746984
+B,Joint:NetSwap,Prison/Incarceration,3041,-0.8084503207659135
+B,Joint:NetSwap,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-0.8524242201717541
+B,Joint:NetSwap,Residence Hall/Dormitory,3019,-0.7392359476273335
+B,Joint:NetSwap,Residential Care Facility,3030,-0.8922143211630125
+B,Joint:NetSwap,Retail Store,2988,-0.8129689330067162
+B,Joint:NetSwap,Senior Care Community,2976,-0.7371363965077486
+B,Joint:NetSwap,Senior Living Community,2981,-0.6978663645420108
+B,Joint:NetSwap,Social/Meeting Hall,3039,-0.8427985762186506
+B,Joint:NetSwap,Strip Mall,3011,-0.7660210617475347
+B,Joint:NetSwap,Supermarket/Grocery Store,2992,-0.8479622744742488
+B,Joint:NetSwap,Urgent Care/Clinic/Other Outpatient,3042,-0.8372576017294543
+B,Joint:NetSwap,Vehicle Dealership,3041,-0.8500934861912343
+B,Joint:NetSwap,Wholesale Club/Supercenter,3034,-0.8362227700963792
+B,Joint:NetSwap,Worship Facility,3031,-0.8639826083277943
+B,Joint:Swap,Adult Education,3040,-6.716353928133968
+B,Joint:Swap,Ambulatory Surgical Center,3042,-6.669823326907079
+B,Joint:Swap,Automobile Dealership,3038,-6.675029071776343
+B,Joint:Swap,Bank Branch,3040,-6.808481323603593
+B,Joint:Swap,College/University,2946,-6.543472554822877
+B,Joint:Swap,Commerce de détail,3042,-6.804144785269074
+B,Joint:Swap,Convention Center,3042,-6.756095469719034
+B,Joint:Swap,Courthouse,3040,-7.100154453904375
+B,Joint:Swap,Data Center,3040,-7.274770392407972
+B,Joint:Swap,Distribution Center,3042,-6.800691019749356
+B,Joint:Swap,Enclosed Mall,3034,-6.837135327678542
+B,Joint:Swap,Financial Office,3037,-6.744458877777437
+B,Joint:Swap,Fitness Center/Health Club/Gym,3032,-6.6592345078439
+B,Joint:Swap,Hotel,2950,-6.679224710278332
+B,Joint:Swap,Ice/Curling Rink,3042,-6.823114820805082
+B,Joint:Swap,Indoor Arena,3042,-6.701458011560985
+B,Joint:Swap,K-12 School,2543,-8.077369029844496
+B,Joint:Swap,Laboratory,3017,-5.495150305025125
+B,Joint:Swap,Library,3035,-6.6805032618871
+B,Joint:Swap,Lifestyle Center,3042,-6.812607166242582
+B,Joint:Swap,Medical Office,3027,-7.01783384844956
+B,Joint:Swap,Mixed Use Property,3004,-6.632509957614418
+B,Joint:Swap,Movie Theater,3039,-6.8127539733220175
+B,Joint:Swap,Multifamily Housing,1504,-10.48978544498038
+B,Joint:Swap,Museum,3037,-6.809227120814435
+B,Joint:Swap,Office,2668,-6.863738530409705
+B,Joint:Swap,Other,3014,-6.489819721874386
+B,Joint:Swap,Other - Education,3041,-6.779629763255594
+B,Joint:Swap,Other - Entertainment/Public Assembly,3038,-6.849632706870974
+B,Joint:Swap,Other - Lodging/Residential,3039,-6.824349837248995
+B,Joint:Swap,Other - Mall,3036,-6.686932192051976
+B,Joint:Swap,Other - Public Services,3041,-6.8129954507873265
+B,Joint:Swap,Other - Recreation,3027,-6.663299352573227
+B,Joint:Swap,Other - Services,3042,-6.78356895990789
+B,Joint:Swap,Outpatient Rehabilitation/Physical Therapy,3041,-6.808918214721781
+B,Joint:Swap,Performing Arts,3035,-6.819543660130255
+B,Joint:Swap,Pre-school/Daycare,3041,-6.790068885517886
+B,Joint:Swap,Prison/Incarceration,3041,-6.660248815750284
+B,Joint:Swap,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-6.8062688878810444
+B,Joint:Swap,Residence Hall/Dormitory,3019,-6.645251220177178
+B,Joint:Swap,Residential Care Facility,3030,-6.952987059252421
+B,Joint:Swap,Retail Store,2988,-6.868027430241843
+B,Joint:Swap,Senior Care Community,2976,-6.432057851991541
+B,Joint:Swap,Senior Living Community,2981,-6.386086242713459
+B,Joint:Swap,Social/Meeting Hall,3039,-6.785889486855072
+B,Joint:Swap,Strip Mall,3011,-6.493716964860216
+B,Joint:Swap,Supermarket/Grocery Store,2992,-6.682509444614495
+B,Joint:Swap,Urgent Care/Clinic/Other Outpatient,3042,-6.747159659030882
+B,Joint:Swap,Vehicle Dealership,3041,-6.745115803043871
+B,Joint:Swap,Wholesale Club/Supercenter,3034,-6.698311372286252
+B,Joint:Swap,Worship Facility,3031,-6.8524227859076365
+B,Joint:Anti,Adult Education,3040,-1.481421793400934
+B,Joint:Anti,Ambulatory Surgical Center,3042,-1.4452041641800188
+B,Joint:Anti,Automobile Dealership,3038,-1.4486225569699693
+B,Joint:Anti,Bank Branch,3040,-1.498277397631577
+B,Joint:Anti,College/University,2946,-1.2608892452129303
+B,Joint:Anti,Commerce de détail,3042,-1.4969169472665942
+B,Joint:Anti,Convention Center,3042,-1.5525206225221875
+B,Joint:Anti,Courthouse,3040,-1.6790687554778407
+B,Joint:Anti,Data Center,3040,-1.4967496440289925
+B,Joint:Anti,Distribution Center,3042,-1.4983409268398864
+B,Joint:Anti,Enclosed Mall,3034,-1.4535926491165412
+B,Joint:Anti,Financial Office,3037,-1.506680166670641
+B,Joint:Anti,Fitness Center/Health Club/Gym,3032,-1.4955762777305686
+B,Joint:Anti,Hotel,2950,-1.492909773227686
+B,Joint:Anti,Ice/Curling Rink,3042,-1.4967884707555061
+B,Joint:Anti,Indoor Arena,3042,-1.3807582454910268
+B,Joint:Anti,K-12 School,2543,-1.9611703802073208
+B,Joint:Anti,Laboratory,3017,-0.7469936203309749
+B,Joint:Anti,Library,3035,-1.436200827671238
+B,Joint:Anti,Lifestyle Center,3042,-1.4941628394748505
+B,Joint:Anti,Medical Office,3027,-1.5929847027353878
+B,Joint:Anti,Mixed Use Property,3004,-1.7653292143515582
+B,Joint:Anti,Movie Theater,3039,-1.5122783704460447
+B,Joint:Anti,Multifamily Housing,1504,-3.602858833371493
+B,Joint:Anti,Museum,3037,-1.61525039430399
+B,Joint:Anti,Office,2668,-1.7842716119014312
+B,Joint:Anti,Other,3014,-1.3636529641921085
+B,Joint:Anti,Other - Education,3041,-1.4839665901495556
+B,Joint:Anti,Other - Entertainment/Public Assembly,3038,-1.5064239734840583
+B,Joint:Anti,Other - Lodging/Residential,3039,-1.4850444533589222
+B,Joint:Anti,Other - Mall,3036,-1.4281551477101044
+B,Joint:Anti,Other - Public Services,3041,-1.507551120836854
+B,Joint:Anti,Other - Recreation,3027,-1.4064297780817014
+B,Joint:Anti,Other - Services,3042,-1.4866718403387877
+B,Joint:Anti,Outpatient Rehabilitation/Physical Therapy,3041,-1.5107642200978895
+B,Joint:Anti,Performing Arts,3035,-1.496131020970814
+B,Joint:Anti,Pre-school/Daycare,3041,-1.4982798098357055
+B,Joint:Anti,Prison/Incarceration,3041,-1.4583858990558023
+B,Joint:Anti,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-1.4958301749218663
+B,Joint:Anti,Residence Hall/Dormitory,3019,-1.3725005308367844
+B,Joint:Anti,Residential Care Facility,3030,-1.6062510389038982
+B,Joint:Anti,Retail Store,2988,-1.3227174408199678
+B,Joint:Anti,Senior Care Community,2976,-1.0368083281531402
+B,Joint:Anti,Senior Living Community,2981,-0.9946896415879369
+B,Joint:Anti,Social/Meeting Hall,3039,-1.484360243163026
+B,Joint:Anti,Strip Mall,3011,-1.3852670236461704
+B,Joint:Anti,Supermarket/Grocery Store,2992,-1.4128290863720339
+B,Joint:Anti,Urgent Care/Clinic/Other Outpatient,3042,-1.4761695872658196
+B,Joint:Anti,Vehicle Dealership,3041,-1.4789891113718068
+B,Joint:Anti,Wholesale Club/Supercenter,3034,-1.4593776712655333
+B,Joint:Anti,Worship Facility,3031,-1.4933872223771971
+B,Joint:OnlyNet,Adult Education,3040,-4.055924356909646
+B,Joint:OnlyNet,Ambulatory Surgical Center,3042,-4.067026690388202
+B,Joint:OnlyNet,Automobile Dealership,3038,-4.098736651930032
+B,Joint:OnlyNet,Bank Branch,3040,-4.0754823666834215
+B,Joint:OnlyNet,College/University,2946,-3.8171925209249995
+B,Joint:OnlyNet,Commerce de détail,3042,-4.035598722544009
+B,Joint:OnlyNet,Convention Center,3042,-4.658445927143731
+B,Joint:OnlyNet,Courthouse,3040,-3.8209443404186705
+B,Joint:OnlyNet,Data Center,3040,-2.9919380707531937
+B,Joint:OnlyNet,Distribution Center,3042,-4.057500843349408
+B,Joint:OnlyNet,Enclosed Mall,3034,-4.039609272905536
+B,Joint:OnlyNet,Financial Office,3037,-3.8656342891708695
+B,Joint:OnlyNet,Fitness Center/Health Club/Gym,3032,-4.0761841184559096
+B,Joint:OnlyNet,Hotel,2950,-3.954178827932881
+B,Joint:OnlyNet,Ice/Curling Rink,3042,-4.045100285977717
+B,Joint:OnlyNet,Indoor Arena,3042,-4.052199075414505
+B,Joint:OnlyNet,K-12 School,2543,-4.5937496139018235
+B,Joint:OnlyNet,Laboratory,3017,-3.8051591684973936
+B,Joint:OnlyNet,Library,3035,-4.068274728525617
+B,Joint:OnlyNet,Lifestyle Center,3042,-4.050399629675651
+B,Joint:OnlyNet,Medical Office,3027,-4.083860778249858
+B,Joint:OnlyNet,Mixed Use Property,3004,-3.2438962575311274
+B,Joint:OnlyNet,Movie Theater,3039,-4.074615108314736
+B,Joint:OnlyNet,Multifamily Housing,1504,-6.606293202918184
+B,Joint:OnlyNet,Museum,3037,-3.9539688404373106
+B,Joint:OnlyNet,Office,2668,-4.244921635765864
+B,Joint:OnlyNet,Other,3014,-4.0275602916588396
+B,Joint:OnlyNet,Other - Education,3041,-4.05446689145249
+B,Joint:OnlyNet,Other - Entertainment/Public Assembly,3038,-4.065757368852591
+B,Joint:OnlyNet,Other - Lodging/Residential,3039,-3.8849912842857584
+B,Joint:OnlyNet,Other - Mall,3036,-3.983216294942794
+B,Joint:OnlyNet,Other - Public Services,3041,-4.05810825290097
+B,Joint:OnlyNet,Other - Recreation,3027,-4.070272256788754
+B,Joint:OnlyNet,Other - Services,3042,-4.052681065536386
+B,Joint:OnlyNet,Outpatient Rehabilitation/Physical Therapy,3041,-4.057454665585907
+B,Joint:OnlyNet,Performing Arts,3035,-4.09035080460831
+B,Joint:OnlyNet,Pre-school/Daycare,3041,-4.072765503867277
+B,Joint:OnlyNet,Prison/Incarceration,3041,-4.157715128407642
+B,Joint:OnlyNet,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-4.05859507831733
+B,Joint:OnlyNet,Residence Hall/Dormitory,3019,-3.8660997388900826
+B,Joint:OnlyNet,Residential Care Facility,3030,-4.057735820066677
+B,Joint:OnlyNet,Retail Store,2988,-4.135746893575897
+B,Joint:OnlyNet,Senior Care Community,2976,-4.234140030110394
+B,Joint:OnlyNet,Senior Living Community,2981,-4.253605030162614
+B,Joint:OnlyNet,Social/Meeting Hall,3039,-4.055904678171164
+B,Joint:OnlyNet,Strip Mall,3011,-3.9170345591667384
+B,Joint:OnlyNet,Supermarket/Grocery Store,2992,-4.032223909383762
+B,Joint:OnlyNet,Urgent Care/Clinic/Other Outpatient,3042,-4.046558744912961
+B,Joint:OnlyNet,Vehicle Dealership,3041,-4.062391118244068
+B,Joint:OnlyNet,Wholesale Club/Supercenter,3034,-4.068521033498124
+B,Joint:OnlyNet,Worship Facility,3031,-4.0453100139879545
+B,Plain:prior,Adult Education,3040,0.25873379321624773
+B,Plain:prior,Ambulatory Surgical Center,3042,0.2756387660796727
+B,Plain:prior,Automobile Dealership,3038,0.2636853000877347
+B,Plain:prior,Bank Branch,3040,0.2504035352687203
+B,Plain:prior,College/University,2946,0.35832923669381767
+B,Plain:prior,Commerce de détail,3042,0.250389083417588
+B,Plain:prior,Convention Center,3042,0.22232887568759324
+B,Plain:prior,Courthouse,3040,0.16250973559185639
+B,Plain:prior,Data Center,3040,0.2500681984089494
+B,Plain:prior,Distribution Center,3042,0.24951829383875257
+B,Plain:prior,Enclosed Mall,3034,0.27246504039455555
+B,Plain:prior,Financial Office,3037,0.17035285446138665
+B,Plain:prior,Fitness Center/Health Club/Gym,3032,0.24694017300112672
+B,Plain:prior,Hotel,2950,0.26427163881308674
+B,Plain:prior,Ice/Curling Rink,3042,0.24923778179763983
+B,Plain:prior,Indoor Arena,3042,0.3073086297629336
+B,Plain:prior,K-12 School,2543,0.17554088728815026
+B,Plain:prior,Laboratory,3017,0.47226596514387975
+B,Plain:prior,Library,3035,0.2666786073476609
+B,Plain:prior,Lifestyle Center,3042,0.25165988894614916
+B,Plain:prior,Medical Office,3027,0.20851115170083714
+B,Plain:prior,Mixed Use Property,3004,0.10249539239907071
+B,Plain:prior,Movie Theater,3039,0.24416118114745208
+B,Plain:prior,Multifamily Housing,1504,-0.047252497849887116
+B,Plain:prior,Museum,3037,0.17161154139557666
+B,Plain:prior,Office,2668,-0.10396381564246404
+B,Plain:prior,Other,3014,0.3167625532402284
+B,Plain:prior,Other - Education,3041,0.25708168105210244
+B,Plain:prior,Other - Entertainment/Public Assembly,3038,0.24852848333965444
+B,Plain:prior,Other - Lodging/Residential,3039,0.25600654463995365
+B,Plain:prior,Other - Mall,3036,0.282981672822897
+B,Plain:prior,Other - Public Services,3041,0.24562311886283816
+B,Plain:prior,Other - Recreation,3027,0.29435522382465695
+B,Plain:prior,Other - Services,3042,0.2548613590279595
+B,Plain:prior,Outpatient Rehabilitation/Physical Therapy,3041,0.24381904019502676
+B,Plain:prior,Performing Arts,3035,0.25056131405020843
+B,Plain:prior,Pre-school/Daycare,3041,0.2508795883287282
+B,Plain:prior,Prison/Incarceration,3041,0.2700011974718007
+B,Plain:prior,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,0.2509352386901466
+B,Plain:prior,Residence Hall/Dormitory,3019,0.3011178225382506
+B,Plain:prior,Residential Care Facility,3030,0.20015034170254883
+B,Plain:prior,Retail Store,2988,0.33846366531214067
+B,Plain:prior,Senior Care Community,2976,0.44227821656811744
+B,Plain:prior,Senior Living Community,2981,0.4557271047218676
+B,Plain:prior,Social/Meeting Hall,3039,0.24868929863512837
+B,Plain:prior,Strip Mall,3011,0.2997012949467973
+B,Plain:prior,Supermarket/Grocery Store,2992,0.2805561301159642
+B,Plain:prior,Urgent Care/Clinic/Other Outpatient,3042,0.25542078903593207
+B,Plain:prior,Vehicle Dealership,3041,0.24780786492722542
+B,Plain:prior,Wholesale Club/Supercenter,3034,0.26380676215596377
+B,Plain:prior,Worship Facility,3031,0.25536536411221455
+B,Plain:Camera,Adult Education,3040,-4.5618946954100155
+B,Plain:Camera,Ambulatory Surgical Center,3042,-4.542980508929354
+B,Plain:Camera,Automobile Dealership,3038,-4.528960405540732
+B,Plain:Camera,Bank Branch,3040,-4.602696339994961
+B,Plain:Camera,College/University,2946,-4.3077016023584775
+B,Plain:Camera,Commerce de détail,3042,-4.59809213388763
+B,Plain:Camera,Convention Center,3042,-4.435934052915273
+B,Plain:Camera,Courthouse,3040,-4.857676937817981
+B,Plain:Camera,Data Center,3040,-4.54143072469863
+B,Plain:Camera,Distribution Center,3042,-4.601765897439822
+B,Plain:Camera,Enclosed Mall,3034,-4.575716684926193
+B,Plain:Camera,Financial Office,3037,-4.7918991821779215
+B,Plain:Camera,Fitness Center/Health Club/Gym,3032,-4.5764631349672396
+B,Plain:Camera,Hotel,2950,-4.548056051533508
+B,Plain:Camera,Ice/Curling Rink,3042,-4.596962783290555
+B,Plain:Camera,Indoor Arena,3042,-4.440712578485758
+B,Plain:Camera,K-12 School,2543,-5.529909887591692
+B,Plain:Camera,Laboratory,3017,-3.5961218360978586
+B,Plain:Camera,Library,3035,-4.5028580323263165
+B,Plain:Camera,Lifestyle Center,3042,-4.59570818874953
+B,Plain:Camera,Medical Office,3027,-4.6907434829862185
+B,Plain:Camera,Mixed Use Property,3004,-4.118498676374623
+B,Plain:Camera,Movie Theater,3039,-4.624409778320314
+B,Plain:Camera,Multifamily Housing,1504,-9.574073751071857
+B,Plain:Camera,Museum,3037,-4.800358484942465
+B,Plain:Camera,Office,2668,-4.550314953249044
+B,Plain:Camera,Other,3014,-4.387808298562447
+B,Plain:Camera,Other - Education,3041,-4.573770592176442
+B,Plain:Camera,Other - Entertainment/Public Assembly,3038,-4.607478132966486
+B,Plain:Camera,Other - Lodging/Residential,3039,-4.568843504800265
+B,Plain:Camera,Other - Mall,3036,-4.499273250571477
+B,Plain:Camera,Other - Public Services,3041,-4.6139088433460085
+B,Plain:Camera,Other - Recreation,3027,-4.4923217299924865
+B,Plain:Camera,Other - Services,3042,-4.584693872276376
+B,Plain:Camera,Outpatient Rehabilitation/Physical Therapy,3041,-4.618926586860985
+B,Plain:Camera,Performing Arts,3035,-4.60209540699046
+B,Plain:Camera,Pre-school/Daycare,3041,-4.608767195963245
+B,Plain:Camera,Prison/Incarceration,3041,-4.52670181366655
+B,Plain:Camera,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-4.595167426121559
+B,Plain:Camera,Residence Hall/Dormitory,3019,-4.4271636713719404
+B,Plain:Camera,Residential Care Facility,3030,-4.74610140185549
+B,Plain:Camera,Retail Store,2988,-4.461781947763888
+B,Plain:Camera,Senior Care Community,2976,-3.9577131039562867
+B,Plain:Camera,Senior Living Community,2981,-3.92887665127649
+B,Plain:Camera,Social/Meeting Hall,3039,-4.583384548979721
+B,Plain:Camera,Strip Mall,3011,-4.44650200359627
+B,Plain:Camera,Supermarket/Grocery Store,2992,-4.414802495093974
+B,Plain:Camera,Urgent Care/Clinic/Other Outpatient,3042,-4.581919121971769
+B,Plain:Camera,Vehicle Dealership,3041,-4.571676859996211
+B,Plain:Camera,Wholesale Club/Supercenter,3034,-4.559595972419604
+B,Plain:Camera,Worship Facility,3031,-4.5979133259546545
+B,Fixed:Numeric,Adult Education,3040,-5.365272021177163
+B,Fixed:Numeric,Ambulatory Surgical Center,3042,-5.362904725027019
+B,Fixed:Numeric,Automobile Dealership,3038,-5.337647792183679
+B,Fixed:Numeric,Bank Branch,3040,-5.3977434078145805
+B,Fixed:Numeric,College/University,2946,-5.2280526784802435
+B,Fixed:Numeric,Commerce de détail,3042,-5.392766667323211
+B,Fixed:Numeric,Convention Center,3042,-5.202548378620857
+B,Fixed:Numeric,Courthouse,3040,-5.564830205960737
+B,Fixed:Numeric,Data Center,3040,-4.945828831638043
+B,Fixed:Numeric,Distribution Center,3042,-5.394122768988623
+B,Fixed:Numeric,Enclosed Mall,3034,-5.393902338028306
+B,Fixed:Numeric,Financial Office,3037,-5.369313119138025
+B,Fixed:Numeric,Fitness Center/Health Club/Gym,3032,-5.369483894694861
+B,Fixed:Numeric,Hotel,2950,-5.373587466263454
+B,Fixed:Numeric,Ice/Curling Rink,3042,-5.3904860151061875
+B,Fixed:Numeric,Indoor Arena,3042,-5.292306658266686
+B,Fixed:Numeric,K-12 School,2543,-6.3565385998718735
+B,Fixed:Numeric,Laboratory,3017,-4.617183405800816
+B,Fixed:Numeric,Library,3035,-5.315077443283446
+B,Fixed:Numeric,Lifestyle Center,3042,-5.391653527713672
+B,Fixed:Numeric,Medical Office,3027,-5.446237237579269
+B,Fixed:Numeric,Mixed Use Property,3004,-4.772164621022272
+B,Fixed:Numeric,Movie Theater,3039,-5.413393710028719
+B,Fixed:Numeric,Multifamily Housing,1504,-10.627696478590812
+B,Fixed:Numeric,Museum,3037,-5.511942010831864
+B,Fixed:Numeric,Office,2668,-5.066783574439058
+B,Fixed:Numeric,Other,3014,-5.253912702816191
+B,Fixed:Numeric,Other - Education,3041,-5.375316705637204
+B,Fixed:Numeric,Other - Entertainment/Public Assembly,3038,-5.401008702861353
+B,Fixed:Numeric,Other - Lodging/Residential,3039,-5.369672800001171
+B,Fixed:Numeric,Other - Mall,3036,-5.327578911997885
+B,Fixed:Numeric,Other - Public Services,3041,-5.403996394617506
+B,Fixed:Numeric,Other - Recreation,3027,-5.333659556709358
+B,Fixed:Numeric,Other - Services,3042,-5.383840681322328
+B,Fixed:Numeric,Outpatient Rehabilitation/Physical Therapy,3041,-5.4072100594646715
+B,Fixed:Numeric,Performing Arts,3035,-5.398197524650136
+B,Fixed:Numeric,Pre-school/Daycare,3041,-5.404111216700633
+B,Fixed:Numeric,Prison/Incarceration,3041,-5.341167443547009
+B,Fixed:Numeric,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-5.390388114829698
+B,Fixed:Numeric,Residence Hall/Dormitory,3019,-5.2767135372870495
+B,Fixed:Numeric,Residential Care Facility,3030,-5.4926927795166955
+B,Fixed:Numeric,Retail Store,2988,-5.354367547130491
+B,Fixed:Numeric,Senior Care Community,2976,-4.956347617216183
+B,Fixed:Numeric,Senior Living Community,2981,-4.940026882115343
+B,Fixed:Numeric,Social/Meeting Hall,3039,-5.376896598175803
+B,Fixed:Numeric,Strip Mall,3011,-5.296092484512756
+B,Fixed:Numeric,Supermarket/Grocery Store,2992,-5.248739754539728
+B,Fixed:Numeric,Urgent Care/Clinic/Other Outpatient,3042,-5.371975271162368
+B,Fixed:Numeric,Vehicle Dealership,3041,-5.3639491573320965
+B,Fixed:Numeric,Wholesale Club/Supercenter,3034,-5.369123347283127
+B,Fixed:Numeric,Worship Facility,3031,-5.399539441948998
+B,Numeric:Camera,Adult Education,3040,-20.28486502909663
+B,Numeric:Camera,Ambulatory Surgical Center,3042,-20.271528497190584
+B,Numeric:Camera,Automobile Dealership,3038,-20.298219120623354
+B,Numeric:Camera,Bank Branch,3040,-20.28486502909663
+B,Numeric:Camera,College/University,2946,-20.93210783722123
+B,Numeric:Camera,Commerce de détail,3042,-20.271528497190584
+B,Numeric:Camera,Convention Center,3042,-20.271528497190584
+B,Numeric:Camera,Courthouse,3040,-20.28486502909663
+B,Numeric:Camera,Data Center,3040,-0.09730381365110742
+B,Numeric:Camera,Distribution Center,3042,-20.282995140843322
+B,Numeric:Camera,Enclosed Mall,3034,-20.32498012144158
+B,Numeric:Camera,Financial Office,3037,-20.464836259348125
+B,Numeric:Camera,Fitness Center/Health Club/Gym,3032,-20.338387100413506
+B,Numeric:Camera,Hotel,2950,-20.903725318119918
+B,Numeric:Camera,Ice/Curling Rink,3042,-20.271528497190584
+B,Numeric:Camera,Indoor Arena,3042,-20.271528497190584
+B,Numeric:Camera,K-12 School,2543,-24.24930778153903
+B,Numeric:Camera,Laboratory,3017,-20.439506028655536
+B,Numeric:Camera,Library,3035,-20.318283258139623
+B,Numeric:Camera,Lifestyle Center,3042,-20.271528497190584
+B,Numeric:Camera,Medical Office,3027,-20.371982057632557
+B,Numeric:Camera,Mixed Use Property,3004,-20.52795928377289
+B,Numeric:Camera,Movie Theater,3039,-20.29153987774062
+B,Numeric:Camera,Multifamily Housing,1504,-41.001322931152764
+B,Numeric:Camera,Museum,3037,-19.847463351436062
+B,Numeric:Camera,Office,2668,-23.130067445723064
+B,Numeric:Camera,Other,3014,-20.459850593382136
+B,Numeric:Camera,Other - Education,3041,-20.27819457035638
+B,Numeric:Camera,Other - Entertainment/Public Assembly,3038,-20.298219120623354
+B,Numeric:Camera,Other - Lodging/Residential,3039,-20.29153987774062
+B,Numeric:Camera,Other - Mall,3036,-20.31253795751733
+B,Numeric:Camera,Other - Public Services,3041,-20.27819457035638
+B,Numeric:Camera,Other - Recreation,3027,-20.371982057632557
+B,Numeric:Camera,Other - Services,3042,-20.271528497190584
+B,Numeric:Camera,Outpatient Rehabilitation/Physical Therapy,3041,-20.27819457035638
+B,Numeric:Camera,Performing Arts,3035,-20.318283258139623
+B,Numeric:Camera,Pre-school/Daycare,3041,-20.27819457035638
+B,Numeric:Camera,Prison/Incarceration,3041,-20.27819457035638
+B,Numeric:Camera,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-20.271528497190584
+B,Numeric:Camera,Residence Hall/Dormitory,3019,-20.425965448311942
+B,Numeric:Camera,Residential Care Facility,3030,-20.351811778367576
+B,Numeric:Camera,Retail Store,2988,-20.637881421838607
+B,Numeric:Camera,Senior Care Community,2976,-20.721098685636345
+B,Numeric:Camera,Senior Living Community,2981,-20.686343404378988
+B,Numeric:Camera,Social/Meeting Hall,3039,-20.29153987774062
+B,Numeric:Camera,Strip Mall,3011,-20.480235698589755
+B,Numeric:Camera,Supermarket/Grocery Store,2992,-20.61029067127465
+B,Numeric:Camera,Urgent Care/Clinic/Other Outpatient,3042,-20.45889364672907
+B,Numeric:Camera,Vehicle Dealership,3041,-20.27819457035638
+B,Numeric:Camera,Wholesale Club/Supercenter,3034,-20.32498012144158
+B,Numeric:Camera,Worship Facility,3031,-20.345097224828027
+B,Joint:Weak,Adult Education,3040,-1.9469526649317306
+B,Joint:Weak,Ambulatory Surgical Center,3042,-1.9292022065501493
+B,Joint:Weak,Automobile Dealership,3038,-1.9316572287516218
+B,Joint:Weak,Bank Branch,3040,-1.9714883875565854
+B,Joint:Weak,College/University,2946,-1.7853369983833403
+B,Joint:Weak,Commerce de détail,3042,-1.969338005365951
+B,Joint:Weak,Convention Center,3042,-1.9025819413304232
+B,Joint:Weak,Courthouse,3040,-2.143041669581694
+B,Joint:Weak,Data Center,3040,-1.7431668078959774
+B,Joint:Weak,Distribution Center,3042,-1.9707138727361309
+B,Joint:Weak,Enclosed Mall,3034,-1.947551662541977
+B,Joint:Weak,Financial Office,3037,-1.9576893355590883
+B,Joint:Weak,Fitness Center/Health Club/Gym,3032,-1.9656833529783546
+B,Joint:Weak,Hotel,2950,-1.9317370060286718
+B,Joint:Weak,Ice/Curling Rink,3042,-1.9693570068788622
+B,Joint:Weak,Indoor Arena,3042,-1.8622427305201226
+B,Joint:Weak,K-12 School,2543,-2.468449313531106
+B,Joint:Weak,Laboratory,3017,-1.4381263353102456
+B,Joint:Weak,Library,3035,-1.9213269707785467
+B,Joint:Weak,Lifestyle Center,3042,-1.9675797928935697
+B,Joint:Weak,Medical Office,3027,-2.035872925021076
+B,Joint:Weak,Mixed Use Property,3004,-1.8433120676706782
+B,Joint:Weak,Movie Theater,3039,-1.9851822816927573
+B,Joint:Weak,Multifamily Housing,1504,-4.753177151816566
+B,Joint:Weak,Museum,3037,-2.1054589494457265
+B,Joint:Weak,Office,2668,-2.2244736489049304
+B,Joint:Weak,Other,3014,-1.8357368692902727
+B,Joint:Weak,Other - Education,3041,-1.953817231177363
+B,Joint:Weak,Other - Entertainment/Public Assembly,3038,-1.974421880888178
+B,Joint:Weak,Other - Lodging/Residential,3039,-1.9521049418455614
+B,Joint:Weak,Other - Mall,3036,-1.9044402860707494
+B,Joint:Weak,Other - Public Services,3041,-1.9794693783479338
+B,Joint:Weak,Other - Recreation,3027,-1.895595329799972
+B,Joint:Weak,Other - Services,3042,-1.9606710760383161
+B,Joint:Weak,Outpatient Rehabilitation/Physical Therapy,3041,-1.9828259605425371
+B,Joint:Weak,Performing Arts,3035,-1.974563802876928
+B,Joint:Weak,Pre-school/Daycare,3041,-1.9739691660595857
+B,Joint:Weak,Prison/Incarceration,3041,-1.9236695999081401
+B,Joint:Weak,"Repair Services (Vehicle, Shoe, Locksmith, etc.)",3042,-1.9676189213634672
+B,Joint:Weak,Residence Hall/Dormitory,3019,-1.8646976237573039
+B,Joint:Weak,Residential Care Facility,3030,-2.069270966256453
+B,Joint:Weak,Retail Store,2988,-1.859296953877469
+B,Joint:Weak,Senior Care Community,2976,-1.5777988037537876
+B,Joint:Weak,Senior Living Community,2981,-1.55869766552353
+B,Joint:Weak,Social/Meeting Hall,3039,-1.9685266988778214
+B,Joint:Weak,Strip Mall,3011,-1.872188019850132
+B,Joint:Weak,Supermarket/Grocery Store,2992,-1.8827080315798608
+B,Joint:Weak,Urgent Care/Clinic/Other Outpatient,3042,-1.9502008492807645
+B,Joint:Weak,Vehicle Dealership,3041,-1.9610068645974894
+B,Joint:Weak,Wholesale Club/Supercenter,3034,-1.944738816316059
+B,Joint:Weak,Worship Facility,3031,-1.9661741342793637
+H,Joint:prior,College/University,56,1.1043570283155177
+H,Joint:prior,Convention Center,58,1.1368567565727792
+H,Joint:prior,K-12 School,51,1.0388296541966286
+H,Joint:prior,Laboratory,56,-1.0644487289811018
+H,Joint:prior,Multifamily Housing,30,2.9570557796082326
+H,Joint:prior,Office,57,1.27279682455225
+H,Joint:prior,Other,58,1.1039485413713515
+H,Joint:prior,Other - Recreation,58,0.947811514954112
+H,Joint:prior,Residence Hall/Dormitory,53,1.2705232563444266
+H,Joint:prior,Retail Store,58,1.038888424889936
+H,Joint:prior,Senior Care Community,56,1.7528536227798772
+H,Joint:prior,Senior Living Community,56,1.7528536227798772
+H,Joint:prior,Worship Facility,57,0.9595356908844526
+H,Joint:FG,College/University,56,-0.8106159754088412
+H,Joint:FG,Convention Center,58,-0.42265367363998424
+H,Joint:FG,K-12 School,51,-1.5643575061731538
+H,Joint:FG,Laboratory,56,-4.773862808856686
+H,Joint:FG,Multifamily Housing,30,2.2615211327440523
+H,Joint:FG,Office,57,-0.34319714623940106
+H,Joint:FG,Other,58,-0.42634208258944933
+H,Joint:FG,Other - Recreation,58,-1.248381189153366
+H,Joint:FG,Residence Hall/Dormitory,53,-1.3813927611694727
+H,Joint:FG,Retail Store,58,-0.9649719887719167
+H,Joint:FG,Senior Care Community,56,1.7280243196689713
+H,Joint:FG,Senior Living Community,56,1.7280243196689713
+H,Joint:FG,Worship Facility,57,-1.2613681931492324
+H,Joint:Fixed,College/University,56,1.10435702831549
+H,Joint:Fixed,Convention Center,58,1.136856756572755
+H,Joint:Fixed,K-12 School,51,1.038829654196597
+H,Joint:Fixed,Laboratory,56,-1.0644487289811249
+H,Joint:Fixed,Multifamily Housing,30,2.95705577960822
+H,Joint:Fixed,Office,57,1.2727968245522236
+H,Joint:Fixed,Other,58,1.1039485413713246
+H,Joint:Fixed,Other - Recreation,58,0.9478115149540866
+H,Joint:Fixed,Residence Hall/Dormitory,53,1.2705232563443993
+H,Joint:Fixed,Retail Store,58,1.0388884248899173
+H,Joint:Fixed,Senior Care Community,56,1.7528536227798472
+H,Joint:Fixed,Senior Living Community,56,1.7528536227798472
+H,Joint:Fixed,Worship Facility,57,0.9595356908844238
+H,Joint:Strong,College/University,56,0.23711308236906772
+H,Joint:Strong,Convention Center,58,-0.09430467757902182
+H,Joint:Strong,K-12 School,51,0.07646709679686375
+H,Joint:Strong,Laboratory,56,-0.36543547290810696
+H,Joint:Strong,Multifamily Housing,30,-0.018130301584001144
+H,Joint:Strong,Office,57,0.02042252569079675
+H,Joint:Strong,Other,58,-0.02087064699289651
+H,Joint:Strong,Other - Recreation,58,0.02189003256161684
+H,Joint:Strong,Residence Hall/Dormitory,53,0.22395269509064475
+H,Joint:Strong,Retail Store,58,0.020693582717364694
+H,Joint:Strong,Senior Care Community,56,0.18534977546386916
+H,Joint:Strong,Senior Living Community,56,0.18534977546386916
+H,Joint:Strong,Worship Facility,57,0.08649889492754208
+H,Joint:Numeric,College/University,56,2.2152188541310656
+H,Joint:Numeric,Convention Center,58,3.0192497884926013
+H,Joint:Numeric,K-12 School,51,2.3515201791155986
+H,Joint:Numeric,Laboratory,56,-4.016314578435221
+H,Joint:Numeric,Multifamily Housing,30,8.565152406787412
+H,Joint:Numeric,Office,57,3.207457227726675
+H,Joint:Numeric,Other,58,2.779783761182814
+H,Joint:Numeric,Other - Recreation,58,2.193522272979218
+H,Joint:Numeric,Residence Hall/Dormitory,53,2.9856761702420336
+H,Joint:Numeric,Retail Store,58,2.476931473360666
+H,Joint:Numeric,Senior Care Community,56,4.943161192706826
+H,Joint:Numeric,Senior Living Community,56,4.943161192706826
+H,Joint:Numeric,Worship Facility,57,2.1861780944098537
+H,Joint:NetSwap,College/University,56,0.24370190747324422
+H,Joint:NetSwap,Convention Center,58,0.5898784498894115
+H,Joint:NetSwap,K-12 School,51,0.2834495959472858
+H,Joint:NetSwap,Laboratory,56,-2.9647612691240997
+H,Joint:NetSwap,Multifamily Housing,30,3.714001729921107
+H,Joint:NetSwap,Office,57,0.5590635896066085
+H,Joint:NetSwap,Other,58,0.46523393334857316
+H,Joint:NetSwap,Other - Recreation,58,0.21614617854685714
+H,Joint:NetSwap,Residence Hall/Dormitory,53,1.153958333849218
+H,Joint:NetSwap,Retail Store,58,0.3159696170697491
+H,Joint:NetSwap,Senior Care Community,56,1.2123992080527348
+H,Joint:NetSwap,Senior Living Community,56,1.2123992080527348
+H,Joint:NetSwap,Worship Facility,57,0.28471774311406967
+H,Joint:Swap,College/University,56,1.2469722920028108
+H,Joint:Swap,Convention Center,58,1.8949872823367317
+H,Joint:Swap,K-12 School,51,0.5453906941319218
+H,Joint:Swap,Laboratory,56,-9.21401722028035
+H,Joint:Swap,Multifamily Housing,30,14.361839795001744
+H,Joint:Swap,Office,57,1.9107459457198657
+H,Joint:Swap,Other,58,1.3708978637112141
+H,Joint:Swap,Other - Recreation,58,0.6271799363296291
+H,Joint:Swap,Residence Hall/Dormitory,53,1.7537468909054506
+H,Joint:Swap,Retail Store,58,0.9425992670293626
+H,Joint:Swap,Senior Care Community,56,3.8011163047076435
+H,Joint:Swap,Senior Living Community,56,3.8011163047076435
+H,Joint:Swap,Worship Facility,57,0.01875870337196255
+H,Joint:Anti,College/University,56,1.9043407148369904
+H,Joint:Anti,Convention Center,58,1.976870529020366
+H,Joint:Anti,K-12 School,51,1.7313189777224645
+H,Joint:Anti,Laboratory,56,-2.853361870526259
+H,Joint:Anti,Multifamily Housing,30,5.592652711527066
+H,Joint:Anti,Office,57,2.257218513445622
+H,Joint:Anti,Other,58,1.914536111757087
+H,Joint:Anti,Other - Recreation,58,1.5908576561442112
+H,Joint:Anti,Residence Hall/Dormitory,53,2.2666031770024317
+H,Joint:Anti,Retail Store,58,1.7757425031356298
+H,Joint:Anti,Senior Care Community,56,3.701079041148783
+H,Joint:Anti,Senior Living Community,56,3.701079041148783
+H,Joint:Anti,Worship Facility,57,1.6231728755241777
+H,Joint:OnlyNet,College/University,56,0.6604397175710606
+H,Joint:OnlyNet,Convention Center,58,1.4946304999725788
+H,Joint:OnlyNet,K-12 School,51,0.9177383211455749
+H,Joint:OnlyNet,Laboratory,56,-2.7055498338139654
+H,Joint:OnlyNet,Multifamily Housing,30,4.617695143247479
+H,Joint:OnlyNet,Office,57,1.1093498819902579
+H,Joint:OnlyNet,Other,58,1.1367682693444063
+H,Joint:OnlyNet,Other - Recreation,58,1.2945492383070842
+H,Joint:OnlyNet,Residence Hall/Dormitory,53,0.8443839503970444
+H,Joint:OnlyNet,Retail Store,58,0.8816942148623409
+H,Joint:OnlyNet,Senior Care Community,56,0.7424790991443767
+H,Joint:OnlyNet,Senior Living Community,56,0.7424790991443767
+H,Joint:OnlyNet,Worship Facility,57,0.9205723768981492
+H,Plain:prior,College/University,56,1.1043570283155177
+H,Plain:prior,Convention Center,58,1.1368567565727792
+H,Plain:prior,K-12 School,51,1.0388296541966286
+H,Plain:prior,Laboratory,56,-1.0644487289811018
+H,Plain:prior,Multifamily Housing,30,2.9570557796082326
+H,Plain:prior,Office,57,1.27279682455225
+H,Plain:prior,Other,58,1.1039485413713515
+H,Plain:prior,Other - Recreation,58,0.947811514954112
+H,Plain:prior,Residence Hall/Dormitory,53,1.2705232563444266
+H,Plain:prior,Retail Store,58,1.038888424889936
+H,Plain:prior,Senior Care Community,56,1.7528536227798772
+H,Plain:prior,Senior Living Community,56,1.7528536227798772
+H,Plain:prior,Worship Facility,57,0.9595356908844526
+H,Plain:Camera,College/University,56,2.2152188541310887
+H,Plain:Camera,Convention Center,58,3.019249788492622
+H,Plain:Camera,K-12 School,51,2.3515201791156244
+H,Plain:Camera,Laboratory,56,-4.016314578435211
+H,Plain:Camera,Multifamily Housing,30,8.56515240678745
+H,Plain:Camera,Office,57,3.207457227726699
+H,Plain:Camera,Other,58,2.779783761182836
+H,Plain:Camera,Other - Recreation,58,2.1935222729792416
+H,Plain:Camera,Residence Hall/Dormitory,53,2.98567617024206
+H,Plain:Camera,Retail Store,58,2.476931473360682
+H,Plain:Camera,Senior Care Community,56,4.943161192706848
+H,Plain:Camera,Senior Living Community,56,4.943161192706848
+H,Plain:Camera,Worship Facility,57,2.1861780944098768
+H,Fixed:Numeric,College/University,56,1.1108618258155747
+H,Fixed:Numeric,Convention Center,58,1.8823930319198445
+H,Fixed:Numeric,K-12 School,51,1.3126905249190024
+H,Fixed:Numeric,Laboratory,56,-2.9518658494540966
+H,Fixed:Numeric,Multifamily Housing,30,5.608096627179192
+H,Fixed:Numeric,Office,57,1.9346604031744525
+H,Fixed:Numeric,Other,58,1.67583521981149
+H,Fixed:Numeric,Other - Recreation,58,1.2457107580251323
+H,Fixed:Numeric,Residence Hall/Dormitory,53,1.7151529138976347
+H,Fixed:Numeric,Retail Store,58,1.4380430484707507
+H,Fixed:Numeric,Senior Care Community,56,3.1903075699269787
+H,Fixed:Numeric,Senior Living Community,56,3.1903075699269787
+H,Fixed:Numeric,Worship Facility,57,1.2266424035254304
+H,Numeric:Camera,College/University,56,2.3710134384947154e-14
+H,Numeric:Camera,Convention Center,58,2.1324449230685312e-14
+H,Numeric:Camera,K-12 School,51,2.4548554909986198e-14
+H,Numeric:Camera,Laboratory,56,9.228596722788922e-15
+H,Numeric:Camera,Multifamily Housing,30,3.4516587119368435e-14
+H,Numeric:Camera,Office,57,2.344375505940635e-14
+H,Numeric:Camera,Other,58,2.236984543961971e-14
+H,Numeric:Camera,Other - Recreation,58,2.19778218612693e-14
+H,Numeric:Camera,Residence Hall/Dormitory,53,2.6160485378236647e-14
+H,Numeric:Camera,Retail Store,58,1.4137350294261304e-14
+H,Numeric:Camera,Senior Care Community,56,2.3101097754295635e-14
+H,Numeric:Camera,Senior Living Community,56,2.3101097754295635e-14
+H,Numeric:Camera,Worship Facility,57,2.316120005337309e-14
+H,Joint:Weak,College/University,56,1.7633065165642492
+H,Joint:Weak,Convention Center,58,2.1791068410833336
+H,Joint:Weak,K-12 School,51,1.8130621311770387
+H,Joint:Weak,Laboratory,56,-2.324019534191975
+H,Joint:Weak,Multifamily Housing,30,5.771212799591644
+H,Joint:Weak,Office,57,2.3403168193284793
+H,Joint:Weak,Other,58,2.040499707610278
+H,Joint:Weak,Other - Recreation,58,1.673724601081654
+H,Joint:Weak,Residence Hall/Dormitory,53,2.2200295496062985
+H,Joint:Weak,Retail Store,58,1.8599338490728423
+H,Joint:Weak,Senior Care Community,56,3.3589328838989916
+H,Joint:Weak,Senior Living Community,56,3.3589328838989916
+H,Joint:Weak,Worship Facility,57,1.6758504163110313

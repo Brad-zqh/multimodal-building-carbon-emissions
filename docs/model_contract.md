@@ -30,3 +30,23 @@ completeness. Missing modalities are masked; no seven-source-complete
 intersection is imposed. Feature standardization and PCA must use FIT only.
 The234-row dictionary lists raw coordinate definitions, not the dimensionality
 after finite indicators, coverage context and one-hot expansion in one split.
+
+## No-video development contract
+
+The current candidate in `mf_gtnnwr/no_video_development.py` is a separate
+three-channel interface. Its learned media channels are Street-view, Maps
+photos and Maps review text. Each channel is projected from 48 input values to
+a 16-dimensional token. A 32-dimensional context is formed from standardized
+numeric inputs and 24 space–time proximity values. Query attention is masked by
+source availability and includes a zero null option. The local block is
+81–96–96 with a residual skip, followed by zero-initialized ten-term
+coefficient and scalar residual heads. The bounded correction is
+`0.25*tanh(shift/0.25)` around the supplied baseline.
+
+The six registered contrasts are `numeric`, `legacy`, `uniform`, `query`,
+`shuffled` and `noText`. This branch does not accept a video tensor and does
+not silently substitute one. Landsat and other non-media variables remain part
+of the qualified numeric/context inputs when the full study pipeline is run.
+The public module intentionally omits study-specific loaders and weights, so
+the synthetic demo verifies the forward contract but cannot reproduce the
+Chicago estimates by itself.
