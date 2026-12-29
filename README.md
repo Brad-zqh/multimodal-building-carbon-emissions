@@ -1,20 +1,15 @@
 # MF-GTNNWR
 
-This repository contains the six-source model for estimating annual building
-operating emissions, a separate estimator for a fixed property inventory, and
-code to compare retrofit priorities at the same treated floor area.
+This repository contains the six-source MF-GTNNWR workflow for estimating annual building operating emissions and evaluating retrofit priorities at a fixed treated floor area.
 
 | Question | Module | Inputs |
 | --- | --- | --- |
-| How well does the model predict later reports for held-out properties? | `aligned`, `fusion` | Six sources, 157 features, 96 fitting references |
-| Which properties account for emissions across a fixed stock? | `inventory`, `application_model` | Separate A/B fits, 129 source features plus finite-value indicators |
-| How much of the reported total does a fixed-area ranking cover? | `evaluation` | Property-level predictions and reports |
-| How do income constraints change potential savings? | `allocation` | A fixed inventory, floor area, census income and a stated reduction rate |
+| How well does the model predict later reports for held-out properties? | `aligned`, `fusion` | Six sources, 157 features and 96 fitting references |
+| Which properties account for emissions across the fixed stock? | `inventory`, `application_model` | The same fitted MF-GTNNWR inputs and property-year features |
+| How much of the reported total does a fixed-area ranking cover? | `evaluation` | MF-GTNNWR property-level predictions and reports |
+| How do income constraints change potential savings? | `allocation` | MF-GTNNWR predictions, floor area, census income and a stated reduction rate |
 
-The first two estimators have different inputs and prediction rules. See the
-[model guide](docs/six_sources.md) and [validation scope](docs/validation_scope.md).
-The original seven-source experiment remains documented under
-[earlier versions](docs/model_contract.md). It is separate from the six-source evaluation.
+All study analyses use MF-GTNNWR. The fixed-stock estimator applies the fitted model to the same 3,849-property inventory across 2018–2023. Historical experimental contracts remain in the documentation for provenance and are not part of the current primary analysis.
 
 ## Run the examples
 
@@ -57,7 +52,7 @@ for a city.
 
 ## Version and licence
 
-Use tag `v0.2.0` for the six-source implementation. See the
-[release notes](RELEASE_NOTES.md) for the scope of earlier versions.
-The code is available under the [MIT licence](LICENSE). The providers' terms apply
-to third-party data and pretrained encoders.
+Use tag `v0.2.0` for the six-source MF-GTNNWR implementation. See the
+[release notes](RELEASE_NOTES.md) for provenance of earlier contracts.
+The code is available under the [MIT licence](LICENSE). The providers' terms apply to
+third-party data and pretrained encoders.
