@@ -1,0 +1,158 @@
+id,code,source,feature,model,computation,units,field
+1,"s0[:,0]",Google Street View,Glazed façade,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_glazed_facade
+2,"s0[:,1]",Google Street View,High-rise appearance,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_tall_building
+3,"s0[:,2]",Google Street View,Residential appearance,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_residential_use
+4,"s0[:,3]",Google Street View,Retail or food service,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_retail_food_use
+5,"s0[:,4]",Google Street View,Office appearance,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_office_use
+6,"s0[:,5]",Google Street View,Warehouse or industrial use,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_industrial_warehouse_use
+7,"s0[:,6]",Google Street View,Institutional use,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_institutional_use
+8,"s0[:,7]",Google Street View,Hotel appearance,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_hotel_use
+9,"s0[:,8]",Google Street View,Façade shading,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_facade_shading
+10,"s0[:,9]",Google Street View,Tree shade,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_tree_shading
+11,"s0[:,10]",Google Street View,Visible mechanical equipment,SigLIP 2,Mean contrast in cosine similarity across street views,Contrast score,building_concept_mechanical_equipment_visible
+12,"s0[:,11]",Google Street View,Curtain wall and large windows,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[0]
+13,"s0[:,12]",Google Street View,Overhangs and awnings,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[1]
+14,"s0[:,13]",Google Street View,Window air conditioners,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[2]
+15,"s0[:,14]",Google Street View,Rooftop cooling plant,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[3]
+16,"s0[:,15]",Google Street View,Exhaust grilles and ducts,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[4]
+17,"s0[:,16]",Google Street View,Vestibule or revolving door,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[5]
+18,"s0[:,17]",Google Street View,Open shop entrance,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[6]
+19,"s0[:,18]",Google Street View,Loading bays and trucks,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[7]
+20,"s0[:,19]",Google Street View,Daylit atrium,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[8]
+21,"s0[:,20]",Google Street View,Dense artificial lighting,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[9]
+22,"s0[:,21]",Google Street View,Computers or servers,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[10]
+23,"s0[:,22]",Google Street View,Refrigerated displays,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[11]
+24,"s0[:,23]",Google Street View,Commercial cooking,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[12]
+25,"s0[:,24]",Google Street View,Commercial laundry,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[13]
+26,"s0[:,25]",Google Street View,Indoor pool or hot tub,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[14]
+27,"s0[:,26]",Google Street View,Boilers and pipework,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[15]
+28,"s0[:,27]",Google Street View,Operating theatre,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[16]
+29,"s0[:,28]",Google Street View,Laboratory or fume hood,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[17]
+30,"s0[:,29]",Google Street View,Crowded room,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[18]
+31,"s0[:,30]",Google Street View,Vacant storefront,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[19]
+32,"s0[:,31]",Google Street View,Shop lighting at night,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[20]
+33,"s0[:,32]",Google Street View,Façade renovation,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[21]
+34,"s0[:,33]",Google Street View,Close façade view,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[22]
+35,"s0[:,34]",Google Street View,Wide interior view,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[23]
+36,"s1[:,0]",Google Maps reviews,Extended opening,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_extended_opening
+37,"s1[:,1]",Google Maps reviews,Air conditioning,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_air_conditioning
+38,"s1[:,2]",Google Maps reviews,Heat pumps,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_heat_pump
+39,"s1[:,3]",Google Maps reviews,Boiler heating,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_boiler_heating
+40,"s1[:,4]",Google Maps reviews,Commercial refrigeration,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_commercial_refrigeration
+41,"s1[:,5]",Google Maps reviews,Commercial kitchen,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_commercial_kitchen
+42,"s1[:,6]",Google Maps reviews,Envelope upgrade,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_envelope_upgrade
+43,"s1[:,7]",Google Maps reviews,Lighting upgrade,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_lighting_upgrade
+44,"s1[:,8]",Google Maps reviews,Vacancy or closure,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_vacancy_closure
+45,"s1[:,9]",Google Maps reviews,Occupancy or activity,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_occupancy_activity
+46,"s1[:,10]",Google Maps reviews,Freight or loading,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_loading_freight
+47,"s1[:,11]",Google Maps reviews,Industrial activity,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_industrial_activity
+48,"s1[:,12]",Google Maps reviews,Construction work,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_construction_activity
+49,"s1[:,13]",Google Maps reviews,Daily opening duration,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_daily_open_duration_hours_claim
+50,"s1[:,14]",Google Maps reviews,Days open per week,Rules with context screening,"Share of reviews with a qualifying mention, averaged equally across places",Fraction,native_text_fraction_open_days_per_week_claim
+51,"s1[:,15]",Google Maps reviews,Late or extended hours,all-MiniLM-L6-v2,Context similarity difference averaged across reviews and places,Contrast score,native_context_contrast_0
+52,"s1[:,16]",Google Maps reviews,Heating and cooling equipment,all-MiniLM-L6-v2,Context similarity difference averaged across reviews and places,Contrast score,native_context_contrast_1
+53,"s1[:,17]",Google Maps reviews,Building envelope and shade,all-MiniLM-L6-v2,Context similarity difference averaged across reviews and places,Contrast score,native_context_contrast_2
+54,"s1[:,18]",Google Maps reviews,Refrigeration and kitchens,all-MiniLM-L6-v2,Context similarity difference averaged across reviews and places,Contrast score,native_context_contrast_3
+55,"s1[:,19]",Google Maps reviews,High-load uses,all-MiniLM-L6-v2,Context similarity difference averaged across reviews and places,Contrast score,native_context_contrast_4
+56,"s1[:,20]",Google Maps reviews,Renovation,all-MiniLM-L6-v2,Context similarity difference averaged across reviews and places,Contrast score,native_context_contrast_5
+57,"s1[:,21]",Google Maps reviews,Vacancy and closure,all-MiniLM-L6-v2,Context similarity difference averaged across reviews and places,Contrast score,native_context_contrast_6
+58,"s1[:,22]",Google Maps reviews,Occupancy and use,all-MiniLM-L6-v2,Context similarity difference averaged across reviews and places,Contrast score,native_context_contrast_7
+59,"s1[:,23]",Google Maps reviews,Curtain wall and large windows,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[0]
+60,"s1[:,24]",Google Maps reviews,Overhangs and awnings,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[1]
+61,"s1[:,25]",Google Maps reviews,Window air conditioners,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[2]
+62,"s1[:,26]",Google Maps reviews,Rooftop cooling plant,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[3]
+63,"s1[:,27]",Google Maps reviews,Exhaust grilles and ducts,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[4]
+64,"s1[:,28]",Google Maps reviews,Vestibule or revolving door,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[5]
+65,"s1[:,29]",Google Maps reviews,Open shop entrance,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[6]
+66,"s1[:,30]",Google Maps reviews,Loading bays and trucks,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[7]
+67,"s1[:,31]",Google Maps reviews,Daylit atrium,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[8]
+68,"s1[:,32]",Google Maps reviews,Dense artificial lighting,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[9]
+69,"s1[:,33]",Google Maps reviews,Computers or servers,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[10]
+70,"s1[:,34]",Google Maps reviews,Refrigerated displays,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[11]
+71,"s1[:,35]",Google Maps reviews,Commercial cooking,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[12]
+72,"s1[:,36]",Google Maps reviews,Commercial laundry,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[13]
+73,"s1[:,37]",Google Maps reviews,Indoor pool or hot tub,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[14]
+74,"s1[:,38]",Google Maps reviews,Boilers and pipework,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[15]
+75,"s1[:,39]",Google Maps reviews,Operating theatre,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[16]
+76,"s1[:,40]",Google Maps reviews,Laboratory or fume hood,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[17]
+77,"s1[:,41]",Google Maps reviews,Crowded room,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[18]
+78,"s1[:,42]",Google Maps reviews,Vacant storefront,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[19]
+79,"s1[:,43]",Google Maps reviews,Shop lighting at night,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[20]
+80,"s1[:,44]",Google Maps reviews,Façade renovation,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[21]
+81,"s1[:,45]",Google Maps reviews,Close façade view,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[22]
+82,"s1[:,46]",Google Maps reviews,Wide interior view,all-MiniLM-L6-v2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[23]
+83,"s1[:,47]",Google Maps reviews,Review projection 1,all-MiniLM-L6-v2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[0]
+84,"s1[:,48]",Google Maps reviews,Review projection 2,all-MiniLM-L6-v2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[1]
+85,"s1[:,49]",Google Maps reviews,Review projection 3,all-MiniLM-L6-v2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[2]
+86,"s1[:,50]",Google Maps reviews,Review projection 4,all-MiniLM-L6-v2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[3]
+87,"s1[:,51]",Google Maps reviews,Review projection 5,all-MiniLM-L6-v2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[4]
+88,"s1[:,52]",Google Maps reviews,Review projection 6,all-MiniLM-L6-v2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[5]
+89,"s1[:,53]",Google Maps reviews,Review projection 7,all-MiniLM-L6-v2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[6]
+90,"s1[:,54]",Google Maps reviews,Review projection 8,all-MiniLM-L6-v2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[7]
+91,"s2[:,0]",Google Maps photographs,Curtain wall and large windows,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[0]
+92,"s2[:,1]",Google Maps photographs,Overhangs and awnings,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[1]
+93,"s2[:,2]",Google Maps photographs,Window air conditioners,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[2]
+94,"s2[:,3]",Google Maps photographs,Rooftop cooling plant,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[3]
+95,"s2[:,4]",Google Maps photographs,Exhaust grilles and ducts,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[4]
+96,"s2[:,5]",Google Maps photographs,Vestibule or revolving door,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[5]
+97,"s2[:,6]",Google Maps photographs,Open shop entrance,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[6]
+98,"s2[:,7]",Google Maps photographs,Loading bays and trucks,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[7]
+99,"s2[:,8]",Google Maps photographs,Daylit atrium,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[8]
+100,"s2[:,9]",Google Maps photographs,Dense artificial lighting,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[9]
+101,"s2[:,10]",Google Maps photographs,Computers or servers,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[10]
+102,"s2[:,11]",Google Maps photographs,Refrigerated displays,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[11]
+103,"s2[:,12]",Google Maps photographs,Commercial cooking,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[12]
+104,"s2[:,13]",Google Maps photographs,Commercial laundry,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[13]
+105,"s2[:,14]",Google Maps photographs,Indoor pool or hot tub,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[14]
+106,"s2[:,15]",Google Maps photographs,Boilers and pipework,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[15]
+107,"s2[:,16]",Google Maps photographs,Operating theatre,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[16]
+108,"s2[:,17]",Google Maps photographs,Laboratory or fume hood,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[17]
+109,"s2[:,18]",Google Maps photographs,Crowded room,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[18]
+110,"s2[:,19]",Google Maps photographs,Vacant storefront,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[19]
+111,"s2[:,20]",Google Maps photographs,Shop lighting at night,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[20]
+112,"s2[:,21]",Google Maps photographs,Façade renovation,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[21]
+113,"s2[:,22]",Google Maps photographs,Close façade view,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[22]
+114,"s2[:,23]",Google Maps photographs,Wide interior view,SigLIP 2,Normalized projection onto a contrast between two text prototypes,Contrast score,pairs[23]
+115,"s2[:,24]",Google Maps photographs,Place photograph projection 1,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[8]
+116,"s2[:,25]",Google Maps photographs,Place photograph projection 2,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[9]
+117,"s2[:,26]",Google Maps photographs,Place photograph projection 3,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[10]
+118,"s2[:,27]",Google Maps photographs,Place photograph projection 4,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[11]
+119,"s2[:,28]",Google Maps photographs,Place photograph projection 5,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[12]
+120,"s2[:,29]",Google Maps photographs,Place photograph projection 6,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[13]
+121,"s2[:,30]",Google Maps photographs,Place photograph projection 7,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[14]
+122,"s2[:,31]",Google Maps photographs,Place photograph projection 8,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[15]
+123,"s3[:,0]",Flickr images,Flickr image A projection 1,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[16]
+124,"s3[:,1]",Flickr images,Flickr image A projection 2,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[17]
+125,"s3[:,2]",Flickr images,Flickr image A projection 3,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[18]
+126,"s3[:,3]",Flickr images,Flickr image A projection 4,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[19]
+127,"s3[:,4]",Flickr images,Flickr image A projection 5,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[20]
+128,"s3[:,5]",Flickr images,Flickr image A projection 6,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[21]
+129,"s3[:,6]",Flickr images,Flickr image A projection 7,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[22]
+130,"s3[:,7]",Flickr images,Flickr image A projection 8,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[23]
+131,"s3[:,8]",Flickr images,Flickr image B projection 1,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[24]
+132,"s3[:,9]",Flickr images,Flickr image B projection 2,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[25]
+133,"s3[:,10]",Flickr images,Flickr image B projection 3,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[26]
+134,"s3[:,11]",Flickr images,Flickr image B projection 4,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[27]
+135,"s3[:,12]",Flickr images,Flickr image B projection 5,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[28]
+136,"s3[:,13]",Flickr images,Flickr image B projection 6,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[29]
+137,"s3[:,14]",Flickr images,Flickr image B projection 7,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[30]
+138,"s3[:,15]",Flickr images,Flickr image B projection 8,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[31]
+139,"s4[:,0]",Flickr text,Flickr text A projection 1,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[32]
+140,"s4[:,1]",Flickr text,Flickr text A projection 2,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[33]
+141,"s4[:,2]",Flickr text,Flickr text A projection 3,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[34]
+142,"s4[:,3]",Flickr text,Flickr text A projection 4,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[35]
+143,"s4[:,4]",Flickr text,Flickr text A projection 5,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[36]
+144,"s4[:,5]",Flickr text,Flickr text A projection 6,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[37]
+145,"s4[:,6]",Flickr text,Flickr text A projection 7,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[38]
+146,"s4[:,7]",Flickr text,Flickr text A projection 8,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[39]
+147,"s4[:,8]",Flickr text,Flickr text B projection 1,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[40]
+148,"s4[:,9]",Flickr text,Flickr text B projection 2,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[41]
+149,"s4[:,10]",Flickr text,Flickr text B projection 3,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[42]
+150,"s4[:,11]",Flickr text,Flickr text B projection 4,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[43]
+151,"s4[:,12]",Flickr text,Flickr text B projection 5,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[44]
+152,"s4[:,13]",Flickr text,Flickr text B projection 6,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[45]
+153,"s4[:,14]",Flickr text,Flickr text B projection 7,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[46]
+154,"s4[:,15]",Flickr text,Flickr text B projection 8,SigLIP 2 and Gaussian projection,"Coordinate after projection to eight dimensions per group, seed 571",Projection coordinate,direct[47]
+155,"s5[:,0]",Landsat 8,Vegetation index (NDVI),"Landsat 8 Collection 2, Level 2",Normalized difference of near-infrared and red reflectance,Dimensionless,RS_NDVI_mean
+156,"s5[:,1]",Landsat 8,Built-up index (NDBI),"Landsat 8 Collection 2, Level 2",Normalized difference of shortwave and near-infrared reflectance,Dimensionless,RS_NDBI_mean
+157,"s5[:,2]",Landsat 8,Surface temperature,"Landsat 8 Collection 2, Level 2",Scaled thermal surface temperature product,K,RS_LST_K_mean

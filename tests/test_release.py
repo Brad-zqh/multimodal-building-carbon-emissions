@@ -16,7 +16,10 @@ class ReleaseChecks(unittest.TestCase):
         n=QuantileNorm([1,1,4,9]);self.assertEqual(float(n(1)),float(n([1,1])[0]))
     def test_signed_zero_stays_centre(self):self.assertEqual(float(SignedQuantileNorm([-3,-1,0,1,5])(0)),.5)
     def test_feature_dictionary_is_individual(self):
-        rows=list(csv.DictReader((ROOT/'metadata/feature_dictionary.csv').open(encoding='utf-8-sig')));self.assertEqual(len(rows),234);self.assertEqual(len({r['feature_key']for r in rows}),234)
+        with (ROOT/'metadata/feature_dictionary.csv').open(encoding='utf-8-sig') as source:
+            rows=list(csv.DictReader(source))
+        self.assertEqual(len(rows),234)
+        self.assertEqual(len({r['feature_key']for r in rows}),234)
     def test_original_model_sources_parse(self):
         for name,fn in[('development_model.py','model_type'),('application_model.py','modules')]:
             tree=ast.parse((ROOT/'mf_gtnnwr'/name).read_text());self.assertTrue(any(isinstance(n,ast.FunctionDef)and n.name==fn for n in tree.body))

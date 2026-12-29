@@ -1,3 +1,10 @@
+# v0.2.0
+
+- Add the six-source architecture, prepared-packet fitting, masks and validation checks.
+- Add the 157-feature dictionary and the separate A/B inventory workflow.
+- Add property scoring, fixed-area screening, allocation and a synthetic CUDA check.
+- Keep the earlier seven-source files for previous users. No study observations or weights are distributed.
+
 # v0.1.2
 
 - Clarify that vehicle-count dispersion is computed within each 50-frame window.

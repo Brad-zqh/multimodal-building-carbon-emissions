@@ -1,3 +1,5 @@
+> **Earlier seven-source model (v0.1.x).** See the [six-source guide](six_sources.md) for v0.2.0.
+
 # Model contract
 
 The development `model_type()` returns `(torch, Fusion)`. It uses a packed arm

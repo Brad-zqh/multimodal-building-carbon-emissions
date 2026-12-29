@@ -1,0 +1,26 @@
+{
+  "architecture": "six-source MF-GTNNWR",
+  "inputs": [
+    35,
+    55,
+    32,
+    16,
+    16,
+    3
+  ],
+  "arms": [
+    "full",
+    "coverage",
+    "sat_only",
+    "shuffled",
+    "no_street",
+    "no_text",
+    "no_images",
+    "no_time",
+    "no_proximity",
+    "no_coefficients"
+  ],
+  "model_source_sha256": "4e397051612c8e3480d4c40fed865a332e8b466bafc044a5afdd12d9bc3daf92",
+  "training_source_sha256": "5d231359a189aeee0d2765aef864cdf7d3cafcec3437a5ce96b2884b4a9be6f7",
+  "description": "Hashes describe the input scripts before reformatting and removal of project-specific file handling. No data or fitted parameters are included."
+}

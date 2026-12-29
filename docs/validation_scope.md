@@ -1,11 +1,19 @@
 # Validation scope
 
-The original two model-function bodies are preserved exactly and recorded by
-SHA256 in `metadata/model_source_pins.json`. The local release checks parse the
-architecture definitions and validate numerical plotting transformations on
-synthetic inputs. They do not run the study's models, training, inference,
-model selection or evaluation. No claim of empirical reproduction follows from
-the demo or the unit checks. The original frozen experiment remains unchanged.
+The standard suite exercises synthetic inputs, score definitions, tie handling,
+held-out labels, masked permutations, allocation constraints, and compatibility
+with the earlier plotting utilities. The CUDA example independently exercises
+a forward and backward pass of the six-source model and both application heads,
+including the path used for fixed-inventory queries. It checks gradients on
+synthetic data without updating parameters.
 
-The examples use the Matplotlib default DejaVu fonts; proprietary project
-fonts and third-party source photographs are not redistributed.
+For this release, local tests additionally compared the model and design
+functions to the registered source at the Python syntax-tree level. The scoring,
+screening and allocation functions were checked against stored results using
+the original local inputs. Those private checks are not part of the public
+test suite. No empirical training was repeated to prepare this release.
+
+The hashes in `metadata/aligned_source.json` identify the original scripts
+before packaging. `metadata/model_source_pins.json` documents the earlier
+architecture definitions. The seven-source feature dictionary belongs to
+that earlier model. Use `metadata/six_source_features.csv` for this version.
